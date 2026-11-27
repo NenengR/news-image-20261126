@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { width: 1024px; height: 1024px; background: #f7f1e3; font-family: Georgia, 'Times New Roman', serif; color: #111; }
+  .page { width: 1024px; height: 1024px; padding: 26px 30px 22px 30px; }
+  .masthead { text-align: center; border-bottom: 5px double #111; padding-bottom: 8px; }
+  .masthead h1 { font-size: 76px; letter-spacing: 6px; font-weight: 900; line-height: 1; }
+  .dateline { display: flex; justify-content: space-between; font-size: 19px; font-weight: bold; letter-spacing: 2px; padding-top: 7px; text-transform: uppercase; }
+  .lead { margin-top: 14px; }
+  .lead h2 { font-size: 54px; line-height: 1.02; font-weight: 900; letter-spacing: 1px; }
+  .lead .deck { font-size: 21px; line-height: 1.3; margin-top: 8px; font-style: italic; }
+  .scene { width: 964px; height: 272px; margin-top: 10px; border: 2px solid #111; }
+  .row { display: flex; gap: 18px; margin-top: 12px; }
+  .panel { flex: 1; border-top: 3px solid #111; padding-top: 8px; }
+  .panel h3 { font-size: 30px; line-height: 1.05; font-weight: 900; }
+  .panel p { font-size: 18px; line-height: 1.32; margin-top: 6px; }
+  .panel svg { width: 473px; height: 118px; margin-top: 7px; border: 1px solid #555; display: block; }
+  .strip { margin-top: 12px; border-top: 3px solid #111; border-bottom: 3px solid #111; padding: 8px 0 10px 0; }
+  .strip h4 { font-size: 20px; letter-spacing: 3px; text-transform: uppercase; margin-bottom: 8px; }
+  .strip .items { display: flex; gap: 20px; }
+  .strip .item { flex: 1; font-size: 18px; line-height: 1.3; }
+  .strip .item b { display: block; font-size: 19px; }
+  .footer { text-align: center; font-size: 15px; margin-top: 10px; letter-spacing: 1px; color: #333; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="masthead">
+    <h1>THE WORLD TODAY</h1>
+    <div class="dateline"><span>Thursday</span><span>26 November 2026</span><span>One day in the world</span></div>
+  </div>
+
+  <div class="lead">
+    <h2>DRONES OVER KUWAIT</h2>
+    <div class="deck">Two Italian technicians killed as Iranian drones strike an air-defence site; Tehran denies any role, and flights across the Gulf are diverted.</div>
+    <svg class="scene" viewBox="0 0 964 300" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+      <rect width="964" height="300" fill="#0b1026"/>
+      <circle cx="820" cy="52" r="26" fill="#e8e4d2"/>
+      <circle cx="812" cy="46" r="6" fill="#c9c4ae"/>
+      <circle cx="828" cy="58" r="4" fill="#c9c4ae"/>
+      <g fill="#f5d76e"><circle cx="60" cy="40" r="2"/><circle cx="180" cy="70" r="2"/><circle cx="300" cy="30" r="2"/><circle cx="430" cy="55" r="2"/><circle cx="560" cy="35" r="2"/><circle cx="700" cy="70" r="2"/><circle cx="900" cy="30" r="2"/><circle cx="120" cy="95" r="1.6"/><circle cx="380" cy="90" r="1.6"/><circle cx="640" cy="95" r="1.6"/></g>
+      <!-- Kuwait Towers -->
+      <g fill="#1d2b4a" stroke="#3a4d7a" stroke-width="2">
+        <rect x="90" y="150" width="10" height="150"/><circle cx="95" cy="140" r="26"/>
+        <rect x="140" y="110" width="12" height="190"/><circle cx="146" cy="100" r="30"/><circle cx="146" cy="150" r="22"/>
+        <rect x="195" y="170" width="10" height="130"/><circle cx="200" cy="162" r="22"/>
+      </g>
+      <g fill="#f5c542"><circle cx="95" cy="140" r="3"/><circle cx="146" cy="100" r="3"/><circle cx="146" cy="150" r="3"/><circle cx="200" cy="162" r="3"/></g>
+      <!-- city skyline -->
+      <g fill="#141c38">
+        <rect x="0" y="230" width="60" height="70"/><rect x="70" y="250" width="50" height="50"/>
+        <rect x="240" y="240" width="70" height="60"/><rect x="320" y="255" width="45" height="45"/>
+        <rect x="620" y="245" width="60" height="55"/><rect x="690" y="230" width="80" height="70"/>
+        <rect x="790" y="255" width="60" height="45"/><rect x="870" y="240" width="94" height="60"/>
+      </g>
+      <g fill="#f5d76e"><rect x="12" y="245" width="8" height="8"/><rect x="34" y="262" width="8" height="8"/><rect x="255" y="252" width="8" height="8"/><rect x="285" y="268" width="8" height="8"/><rect x="705" y="245" width="8" height="8"/><rect x="735" y="262" width="8" height="8"/><rect x="890" y="252" width="8" height="8"/><rect x="920" y="268" width="8" height="8"/></g>
+      <!-- explosion -->
+      <g>
+        <circle cx="520" cy="180" r="46" fill="#ff7a1a" opacity="0.9"/>
+        <circle cx="520" cy="180" r="30" fill="#ffd23f"/>
+        <circle cx="520" cy="180" r="14" fill="#fff3b0"/>
+        <path d="M520 120 L540 160 L585 150 L545 175 L575 205 L530 190 L520 230 L505 192 L465 205 L495 172 L455 155 L500 158 Z" fill="#ff9d00"/>
+      </g>
+      <!-- smoke -->
+      <g fill="#5a5a5a" opacity="0.85"><circle cx="480" cy="120" r="18"/><circle cx="505" cy="100" r="24"/><circle cx="535" cy="112" r="20"/><circle cx="555" cy="90" r="16"/></g>
+      <!-- defence missile trails -->
+      <path d="M300 300 L470 130" stroke="#ffffff" stroke-width="3" stroke-dasharray="10 6"/>
+      <path d="M760 300 L580 140" stroke="#ffffff" stroke-width="3" stroke-dasharray="10 6"/>
+      <circle cx="470" cy="130" r="5" fill="#ffffff"/><circle cx="580" cy="140" r="5" fill="#ffffff"/>
+      <!-- drone -->
+      <g transform="translate(430,80)">
+        <rect x="-34" y="-4" width="68" height="10" rx="4" fill="#222"/>
+        <circle cx="-38" cy="-8" r="9" fill="none" stroke="#888" stroke-width="2"/>
+        <circle cx="38" cy="-8" r="9" fill="none" stroke="#888" stroke-width="2"/>
+        <circle cx="0" cy="8" r="4" fill="#ff3b30"/>
+      </g>
+      <g transform="translate(660,60)">
+        <rect x="-30" y="-4" width="60" height="9" rx="4" fill="#222"/>
+        <circle cx="-33" cy="-7" r="8" fill="none" stroke="#888" stroke-width="2"/>
+        <circle cx="33" cy="-7" r="8" fill="none" stroke="#888" stroke-width="2"/>
+        <circle cx="0" cy="7" r="4" fill="#ff3b30"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="row">
+    <div class="panel">
+      <h3>STRIKES IN GAZA</h3>
+      <p>Israeli strikes kill nine, including a Hamas deputy minister. Israel threatens to displace a million people if Hamas keeps its weapons.</p>
+      <svg viewBox="0 0 473 130" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="473" height="130" fill="#d8cbb2"/>
+        <g fill="#4a4238"><rect x="0" y="70" width="60" height="60"/><rect x="70" y="85" width="45" height="45"/><rect x="130" y="60" width="55" height="70"/><rect x="200" y="80" width="50" height="50"/><rect x="270" y="65" width="60" height="65"/><rect x="345" y="85" width="55" height="45"/><rect x="415" y="70" width="58" height="60"/></g>
+        <g fill="#6b6b6b" opacity="0.8"><circle cx="150" cy="40" r="22"/><circle cx="180" cy="25" r="28"/><circle cx="215" cy="38" r="20"/><circle cx="300" cy="35" r="24"/><circle cx="330" cy="22" r="18"/></g>
+        <circle cx="165" cy="55" r="12" fill="#ff7a1a"/><circle cx="165" cy="55" r="6" fill="#ffd23f"/>
+        <circle cx="310" cy="50" r="10" fill="#ff7a1a"/>
+      </svg>
+    </div>
+    <div class="panel">
+      <h3>KYIV UNDER FIRE</h3>
+      <p>Russian missiles hit a shopping centre in Kyiv, wounding seven. Ukraine says its defences downed 87 missiles and drones overnight.</p>
+      <svg viewBox="0 0 473 130" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="473" height="130" fill="#1c2438"/>
+        <g fill="#0f1524"><rect x="0" y="75" width="70" height="55"/><rect x="80" y="60" width="55" height="70"/><rect x="150" y="85" width="60" height="45"/><rect x="230" y="70" width="50" height="60"/><rect x="300" y="85" width="65" height="45"/><rect x="380" y="65" width="55" height="65"/></g>
+        <g fill="#f5d76e"><rect x="12" y="88" width="7" height="7"/><rect x="95" y="75" width="7" height="7"/><rect x="165" y="95" width="7" height="7"/><rect x="245" y="82" width="7" height="7"/><rect x="395" y="78" width="7" height="7"/></g>
+        <path d="M120 0 L200 90" stroke="#ffcf3f" stroke-width="4"/>
+        <path d="M330 0 L260 95" stroke="#ffcf3f" stroke-width="4"/>
+        <circle cx="200" cy="90" r="16" fill="#ff7a1a"/><circle cx="200" cy="90" r="8" fill="#ffd23f"/>
+        <circle cx="260" cy="95" r="12" fill="#ff7a1a"/>
+        <g fill="#777" opacity="0.85"><circle cx="185" cy="60" r="16"/><circle cx="210" cy="45" r="20"/><circle cx="245" cy="62" r="14"/></g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="strip">
+    <h4>Also today</h4>
+    <div class="items">
+      <div class="item"><b>UK migration falls</b>Net migration down to 77,000, the lowest since 1997 outside the pandemic years.</div>
+      <div class="item"><b>Cairo tanker blast</b>A fuel tanker overturns and explodes on the Ring Road, killing 31 people.</div>
+      <div class="item"><b>Parade postponed</b>Storm forces the Macy&#8217;s Thanksgiving parade off for the first time in 100 years.</div>
+    </div>
+  </div>
+
+  <div class="footer">THE WORLD TODAY &middot; THURSDAY 26 NOVEMBER 2026 &middot; KUWAIT &middot; GAZA &middot; KYIV &middot; LONDON &middot; CAIRO &middot; NEW YORK</div>
+</div>
+</body>
+</html>
